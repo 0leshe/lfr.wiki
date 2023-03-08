@@ -1,7 +1,7 @@
 # How it works
 Copmuter open port and broadcast it with Your link. If we have answer we wait if server ready, server chek if file from link exists and then it gives command to start trasmit you file piece by piece. Size of one piece is 1kb. After transmit server send 'end sending' and here is your file :). 
 # Base functions
-## lfr.request(int:port, string:link, string:path): bool:success, srting:string_succes,string:path
+## lfr.request(int:port, string:link, string:path): bool:success, srting:string_succes, string:path
 Send a request to server: bool if transmit was success, after reason why error or why success, after path to output file.
 ## lfr.pull(int:port, bool:inf, table:links): bool:success
 Start hosting your files by links from table on Your port. Bool decides if host will be infinity or one-timed.
